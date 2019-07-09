@@ -39,19 +39,19 @@
   
   設定Web Service
   
-  > 使用php-fpm
+  > 如果你要使用swoole功能，你需要擴展 [laravel-swoole](https://github.com/swooletw/laravel-swoole) 套件，並完成相關設定
+
+  - 使用php-fpm
 
   ```
   make setup-fpm
   ```
   
-  > 使用swoole
+  - 使用swoole
   
   ```
   make setup-swoole
   ```
-  
-  > PS. 如果你要使用swoole功能，你需要擴展 [laravel-swoole](https://github.com/swooletw/laravel-swoole) 套件，並完成相關設定
 
   設定Worker Service
 
@@ -61,12 +61,12 @@
 
   建立設定檔
   
+  > 請詳閱設定檔說明
+
   ```
   cp ../deploy/docker/.env.dev docker/.env
   cp ../deploy/docker/docker-compose.yml docker/docker-compose.yml
   ```
-
-  > PS. 請詳閱設定檔說明
 
   啟動
   
